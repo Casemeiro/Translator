@@ -1,0 +1,96 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+h1 {
+    color: #fff;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 1px 2px 8px #0008;
+}
+
+#text {
+    padding: 8px 12px;
+    color: #e0e6ed;
+    background: #232526;
+    border: 1px solid #444;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+textarea {
+    margin: 8px 0;
+    background: #2c2f34;
+    color: #e0e6ed;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 1rem;
+    resize: vertical;
+    transition: box-shadow 0.2s;
+}
+
+textarea:focus {
+    box-shadow: 0 0 0 2px #4f8cff;
+    outline: none;
+}
+
+button {
+    margin: 8px 0;
+    background: linear-gradient(90deg, #4f8cff 0%, #2355a0 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #0003;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #2355a0 0%, #4f8cff 100%);
+    transform: translateY(-2px) scale(1.03);
+}
+
+select {
+    margin: 8px 0;
+    background: #2c2f34;
+    color: #e0e6ed;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 1rem;
+    /* Remove default arrow */
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    /* Add custom arrow */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e0e6ed'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 16px;
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    padding-right: 30px; /* Adjust padding to accommodate arrow */
+}
+
+select:focus {
+    box-shadow: 0 0 0 2px #4f8cff;
+    outline: none;
+    border-color: #4f8cff;
+}
+
+/* Style the options */
+select option {
+    background: #232526;
+    color: #e0e6ed;
+}
